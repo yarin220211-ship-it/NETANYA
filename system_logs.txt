@@ -1,0 +1,82 @@
+[2026-06-01T18:10:10.236Z] [INFO] Initiating deployment sequence for Application Slash Commands...
+[2026-06-01T18:10:10.586Z] [INFO] Successfully deployed all system application slash commands.
+[2026-06-01T19:43:08.970Z] [INFO] Successfully synchronized 0 active exams from persistent storage.
+[2026-06-01T19:43:08.976Z] [INFO] Initiating deployment sequence for Application Slash Commands...
+[2026-06-01T19:43:10.915Z] [INFO] Successfully deployed all system application slash commands.
+[2026-06-01T19:46:20.205Z] [INFO] Automated backup database generated successfully at C:\Users\USER\Downloads\בוט של נתניה סיטי\בוט נתניה\backups\exams-backup-2026-06-01T19-46-20-202Z.json
+[2026-06-01T19:49:52.376Z] [INFO] Saved 1 active exams to file system.
+[2026-06-01T19:49:53.300Z] [INFO] User yarin220211 (1033361658682277959) instantiated a new examination workflow.
+[2026-06-01T19:50:05.572Z] [INFO] Saved 1 active exams to file system.
+[2026-06-01T19:50:07.758Z] [INFO] Saved 0 active exams to file system.
+[2026-06-01T19:50:07.760Z] [WARN] User yarin220211 (1033361658682277959) was terminated from exam due to DM spamming.
+[2026-06-02T12:34:07.749Z] [INFO] Successfully synchronized 0 active exams from persistent storage.
+[2026-06-02T12:34:07.754Z] [INFO] Initiating deployment sequence for Application Slash Commands...
+[2026-06-02T12:34:08.089Z] [INFO] Successfully deployed all system application slash commands.
+[2026-06-02T14:29:09.734Z] [INFO] Successfully synchronized 0 active exams from persistent storage.
+[2026-06-02T14:29:09.741Z] [INFO] Initiating deployment sequence for Application Slash Commands...
+[2026-06-02T14:29:10.045Z] [INFO] Successfully deployed all system application slash commands.
+[2026-06-02T14:58:55.389Z] [INFO] Successfully synchronized 0 active exams from persistent storage.
+[2026-06-02T14:58:55.397Z] [INFO] Initiating deployment sequence for Application Slash Commands...
+[2026-06-02T14:58:55.685Z] [INFO] Successfully deployed all system application slash commands.
+[2026-06-02T15:26:49.856Z] [INFO] Successfully synchronized 0 active exams from persistent storage.
+[2026-06-02T15:26:49.863Z] [INFO] Initiating deployment sequence for Application Slash Commands...
+[2026-06-02T15:26:50.074Z] [INFO] Successfully deployed all system application slash commands.
+[2026-06-02T18:02:40.891Z] [INFO] Successfully synchronized 0 active exams from persistent storage.
+[2026-06-02T18:02:40.903Z] [INFO] Initiating deployment sequence for Application Slash Commands...
+[2026-06-02T18:02:41.225Z] [INFO] Successfully deployed all system application slash commands.
+[2026-06-02T18:54:10.754Z] [INFO] Successfully synchronized 0 active exams from persistent storage.
+[2026-06-02T18:54:10.763Z] [INFO] Initiating deployment sequence for Application Slash Commands...
+[2026-06-02T18:54:11.055Z] [INFO] Successfully deployed all system application slash commands.
+[2026-06-02T19:00:00.585Z] [INFO] Automated backup database generated successfully at C:\Users\USER\Downloads\בוט של נתניה סיטי\בוט נתניה\backups\exams-backup-2026-06-02T19-00-00-566Z.json
+[2026-06-03T11:48:17.979Z] [INFO] Successfully synchronized 0 active exams from persistent storage.
+[2026-06-03T11:48:17.986Z] [INFO] Initiating deployment sequence for Application Slash Commands...
+[2026-06-03T11:48:18.369Z] [INFO] Successfully deployed all system application slash commands.
+[2026-06-03T17:10:37.048Z] [INFO] Successfully synchronized 0 active exams from persistent storage.
+[2026-06-03T17:10:37.056Z] [INFO] Initiating deployment sequence for Application Slash Commands...
+[2026-06-03T17:10:37.372Z] [INFO] Successfully deployed all system application slash commands.
+[2026-06-03T18:22:53.613Z] [INFO] Successfully synchronized 0 active exams from persistent storage.
+[2026-06-03T18:22:53.619Z] [INFO] Initiating deployment sequence for Application Slash Commands...
+[2026-06-03T18:22:53.858Z] [INFO] Successfully deployed all system application slash commands.
+[2026-06-03T18:23:05.357Z] [INFO] Saved 1 active exams to file system.
+[2026-06-03T18:23:08.130Z] [INFO] User powerful_hummingbird_16565 (1278999911853195274) instantiated a new examination workflow.
+[2026-06-03T18:23:17.171Z] [INFO] Saved 1 active exams to file system.
+[2026-06-03T18:23:29.908Z] [INFO] Saved 1 active exams to file system.
+[2026-06-03T18:23:33.019Z] [INFO] Saved 1 active exams to file system.
+[2026-06-03T18:24:00.645Z] [INFO] Saved 1 active exams to file system.
+[2026-06-03T18:24:39.631Z] [INFO] Saved 1 active exams to file system.
+[2026-06-03T18:25:01.425Z] [INFO] Saved 1 active exams to file system.
+[2026-06-03T18:25:06.892Z] [INFO] Saved 1 active exams to file system.
+[2026-06-03T18:26:11.599Z] [INFO] Saved 1 active exams to file system.
+[2026-06-03T18:26:16.463Z] [INFO] Saved 1 active exams to file system.
+[2026-06-03T18:27:58.124Z] [INFO] Saved 1 active exams to file system.
+[2026-06-03T18:29:20.290Z] [INFO] Saved 1 active exams to file system.
+[2026-06-03T18:29:53.963Z] [INFO] Saved 1 active exams to file system.
+[2026-06-03T18:30:31.156Z] [INFO] Saved 1 active exams to file system.
+[2026-06-03T18:30:51.952Z] [INFO] Saved 1 active exams to file system.
+[2026-06-03T18:31:10.763Z] [INFO] Saved 1 active exams to file system.
+[2026-06-03T18:31:29.037Z] [INFO] Saved 1 active exams to file system.
+[2026-06-03T18:31:42.130Z] [INFO] Saved 1 active exams to file system.
+[2026-06-03T18:31:56.327Z] [INFO] Saved 1 active exams to file system.
+[2026-06-03T18:32:09.734Z] [INFO] Saved 1 active exams to file system.
+[2026-06-03T18:32:22.158Z] [INFO] Saved 1 active exams to file system.
+[2026-06-03T18:32:32.418Z] [INFO] Saved 1 active exams to file system.
+[2026-06-03T18:32:44.603Z] [INFO] Saved 1 active exams to file system.
+[2026-06-03T18:32:55.325Z] [INFO] Saved 1 active exams to file system.
+[2026-06-03T18:33:04.723Z] [INFO] Saved 1 active exams to file system.
+[2026-06-03T18:33:15.101Z] [INFO] Saved 1 active exams to file system.
+[2026-06-03T18:33:25.250Z] [INFO] Saved 1 active exams to file system.
+[2026-06-03T18:33:34.864Z] [INFO] Saved 1 active exams to file system.
+[2026-06-03T18:33:44.830Z] [INFO] Saved 1 active exams to file system.
+[2026-06-03T18:34:51.268Z] [INFO] Saved 1 active exams to file system.
+[2026-06-03T18:35:32.420Z] [INFO] Saved 1 active exams to file system.
+[2026-06-03T18:35:48.797Z] [INFO] Saved 1 active exams to file system.
+[2026-06-03T18:35:51.694Z] [INFO] Saved 0 active exams to file system.
+[2026-06-03T18:35:51.696Z] [INFO] User powerful_hummingbird_16565 completed all examination requirements successfully. Dispatched logs.
+[2026-06-03T18:36:56.967Z] [INFO] Candidate 1278999911853195274 accepted via Review Logs Channel Panel by .m1ky.
+[2026-06-03T18:52:53.631Z] [INFO] Garbage Collector: Cleared 1 expired security cooldown identifiers.
+[2026-06-05T09:37:48.526Z] [INFO] Successfully synchronized 0 active exams from persistent storage.
+[2026-06-05T09:37:48.532Z] [INFO] Initiating deployment sequence for Application Slash Commands...
+[2026-06-05T09:37:48.921Z] [INFO] Successfully deployed all system application slash commands.
+[2026-06-07T11:38:32.136Z] [INFO] Successfully synchronized 0 active exams from persistent storage.
+[2026-06-07T11:38:32.142Z] [INFO] Initiating deployment sequence for Application Slash Commands...
+[2026-06-07T11:38:32.498Z] [INFO] Successfully deployed all system application slash commands.
